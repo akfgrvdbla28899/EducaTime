@@ -1,0 +1,2 @@
+# EducaTime
+Tugas TIK sekolah
